@@ -47,7 +47,8 @@
 		   ============================================================ */
 
 		:root {
-			--gap: 20px;
+			/* Gap scales with screen width (1.5% of it), capped at 20px on desktop */
+			--gap: min(1.5vw, 20px);
 			--gutter: 0px;
 			--serif: 'Lora', serif;
 			--sans: 'Teko', sans-serif;
@@ -182,18 +183,6 @@
 			font-size: 15px;
 			line-height: 1.6;
 		}
-
-		@media (max-width: 640px) {
-			.rows .row {
-				flex-wrap: wrap;
-			}
-
-			.rows .row>.photo,
-			.rows .row>.photo--inset {
-				flex-basis: 100% !important;
-				flex-grow: 0;
-			}
-		}
 	</style>
 </head>
 
@@ -220,6 +209,25 @@
 
 		<div style="height:30px"></div>
 		<div class="blackline"></div>
+		<div style="height:35px"></div>
+
+		<!-- ============================================================
+		     0. OPENING PAIR — first thing on the page
+		     ============================================================ -->
+		<div class="rows">
+			<div class="row">
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF8192_small.webp"
+						data-full="content/photo-portfolio/_DSF8192.JPG" alt="Sculptural concrete museum staircase">
+				</figure>
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF7302_small.webp"
+						data-full="content/photo-portfolio/_DSF7302.JPG" alt="White concrete structure in sunlight">
+				</figure>
+			</div>
+		</div>
+
+		<div class="blacklinethin"></div>
 		<div style="height:35px"></div>
 
 		<!-- ============================================================
@@ -414,30 +422,29 @@
 				</figure>
 			</div>
 
-			<!-- DETAILS: Quilotoa crater lake + switchback road + waterfall canyon -->
+			<!-- DETAILS: Quilotoa crater lake (left) + stack on the right:
+			     smaller waterfall canyon, then the two landscape aerials.
+			     --ar set by hand because the waterfall is shrunk to 55% width. -->
 			<div class="row">
 				<figure class="photo">
 					<img src="content/photo-portfolio/_DSF3476_small.webp"
 						data-full="content/photo-portfolio/_DSF3476.jpg" alt="Quilotoa crater lake" loading="lazy">
 				</figure>
 
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF2417_small.webp"
-						data-full="content/photo-portfolio/_DSF2417.jpg" alt="Andean waterfall canyon" loading="lazy">
-				</figure>
-			</div>
-
-			<!-- DETAILS: Páramo grass detail + valley aerial -->
-			<div class="row">
-
-				<figure class="photo">
-					<img src="content/photo-portfolio/DJI_4_small.webp" data-full="content/photo-portfolio/DJI_4.jpg"
-						alt="Mountain switchbacks aerial" loading="lazy">
-				</figure>
-				<figure class="photo">
-					<img src="content/photo-portfolio/DJI_1_small.webp" data-full="content/photo-portfolio/DJI_1.jpg"
-						alt="Andes valley aerial" loading="lazy">
-				</figure>
+				<div class="photo photo--stack" style="--ar: 0.5">
+					<figure style="width: 55%; margin: 0">
+						<img src="content/photo-portfolio/_DSF2417_small.webp"
+							data-full="content/photo-portfolio/_DSF2417.jpg" alt="Andean waterfall canyon" loading="lazy">
+					</figure>
+					<figure>
+						<img src="content/photo-portfolio/DJI_4_small.webp" data-full="content/photo-portfolio/DJI_4.jpg"
+							alt="Mountain switchbacks aerial" loading="lazy">
+					</figure>
+					<figure>
+						<img src="content/photo-portfolio/DJI_1_small.webp" data-full="content/photo-portfolio/DJI_1.jpg"
+							alt="Andes valley aerial" loading="lazy">
+					</figure>
+				</div>
 			</div>
 
 		</div>
@@ -498,7 +505,7 @@
 			</div>
 
 			<!-- DETAILS: Little Island columns centered & smaller with whitespace on both sides -->
-			<div class="row" style="justify-content: center">
+			<div class="row" style="justify-content: flex-end">
 				<figure class="photo photo--inset" style="flex-basis: 45%">
 					<img src="content/photo-portfolio/_DSF0633_small.webp"
 						data-full="content/photo-portfolio/_DSF0633.JPG" alt="Little Island concrete columns"
@@ -532,6 +539,52 @@
 				</figure>
 			</div>
 
+			<!-- HERO (Full-width, full-res) -->
+			<div class="row">
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF1825_small.webp"
+						data-full="content/photo-portfolio/_DSF1825.JPG" alt="Building facade perspective"
+						loading="lazy">
+				</figure>
+			</div>
+
+			<!-- PAIR: Urban street perspective + structural details -->
+			<div class="row">
+				<figure class="photo">
+					<img src="content/photo-portfolio/PXL_20220821_220212761.MP_small.webp"
+						data-full="content/photo-portfolio/PXL_20220821_220212761.MP.jpg" alt="Urban street perspective"
+						loading="lazy">
+				</figure>
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF2715_small.webp"
+						data-full="content/photo-portfolio/_DSF2715.JPG" alt="Structural details"
+						loading="lazy">
+				</figure>
+			</div>
+
+			<!-- HERO (Full-width, full-res) -->
+			<div class="row">
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF0599_small.webp"
+						data-full="content/photo-portfolio/_DSF0599.JPG" alt="Portrait study I"
+						loading="lazy">
+				</figure>
+			</div>
+
+			<!-- PAIR: Portrait studies II & III -->
+			<div class="row">
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF0623_small.webp"
+						data-full="content/photo-portfolio/_DSF0623.JPG" alt="Portrait study II"
+						loading="lazy">
+				</figure>
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF0645_small.webp"
+						data-full="content/photo-portfolio/_DSF0645.JPG" alt="Portrait study III"
+						loading="lazy">
+				</figure>
+			</div>
+
 		</div>
 
 		<div class="blacklinethin"></div>
@@ -553,28 +606,12 @@
 			</div>
 
 			<!-- DETAILS: Concrete spiral staircase centered & smaller with whitespace on both sides -->
-			<div class="row" style="justify-content: center">
+			<div class="row" style="justify-content: flex-end">
 				<figure class="photo photo--inset" style="flex-basis: 45%">
 					<img src="content/photo-portfolio/_DSF7414_small.webp"
 						data-full="content/photo-portfolio/_DSF7414.jpg" alt="Concrete spiral staircase" loading="lazy">
 				</figure>
 			</div>
-
-			<!-- DETAILS: Museum stair + sunlit colonnade on the line below -->
-			<div class="row">
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF8192_small.webp"
-						data-full="content/photo-portfolio/_DSF8192.JPG" alt="Sculptural concrete museum staircase"
-						loading="lazy">
-				</figure>
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF7302_small.webp"
-						data-full="content/photo-portfolio/_DSF7302.JPG" alt="White concrete structure in sunlight"
-						loading="lazy">
-				</figure>
-			</div>
-
-
 
 		</div>
 
@@ -587,11 +624,16 @@
 		     ============================================================ -->
 		<div class="rows">
 
-			<!-- HERO (Full-width, full-res) -->
+			<!-- PAIR: Top-down vineyard rows + architectural geometry study -->
 			<div class="row">
 				<figure class="photo">
 					<img src="content/photo-portfolio/DJI_0126.jpg" data-full="content/photo-portfolio/DJI_0126.jpg"
-						alt="Top-down vineyard rows hero" loading="lazy">
+						alt="Top-down vineyard rows" loading="lazy">
+				</figure>
+				<figure class="photo">
+					<img src="content/photo-portfolio/_DSF7327_small.webp"
+						data-full="content/photo-portfolio/_DSF7327.JPG" alt="Architectural geometry study"
+						loading="lazy">
 				</figure>
 			</div>
 
@@ -637,58 +679,11 @@
 				</figure>
 			</div>
 
-			<!-- AERIAL PAIR: Second drone view + architectural study -->
+			<!-- PAIR: Second drone view + landscape sunset -->
 			<div class="row">
 				<figure class="photo">
 					<img src="content/photo-portfolio/DJI_0542_small.webp"
 						data-full="content/photo-portfolio/DJI_0542.JPG" alt="Aerial mountain vista"
-						loading="lazy">
-				</figure>
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF7327_small.webp"
-						data-full="content/photo-portfolio/_DSF7327.JPG" alt="Architectural geometry study"
-						loading="lazy">
-				</figure>
-			</div>
-
-			<!-- TRIPTYCH: Portrait sequence -->
-			<div class="row">
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF0599_small.webp"
-						data-full="content/photo-portfolio/_DSF0599.JPG" alt="Portrait study I"
-						loading="lazy">
-				</figure>
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF0623_small.webp"
-						data-full="content/photo-portfolio/_DSF0623.JPG" alt="Portrait study II"
-						loading="lazy">
-				</figure>
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF0645_small.webp"
-						data-full="content/photo-portfolio/_DSF0645.JPG" alt="Portrait study III"
-						loading="lazy">
-				</figure>
-			</div>
-
-			<!-- PAIR: Architectural perspective studies -->
-			<div class="row">
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF1825_small.webp"
-						data-full="content/photo-portfolio/_DSF1825.JPG" alt="Building facade perspective"
-						loading="lazy">
-				</figure>
-				<figure class="photo">
-					<img src="content/photo-portfolio/_DSF2715_small.webp"
-						data-full="content/photo-portfolio/_DSF2715.JPG" alt="Structural details"
-						loading="lazy">
-				</figure>
-			</div>
-
-			<!-- PAIR: Urban street perspective & landscape sunset -->
-			<div class="row">
-				<figure class="photo">
-					<img src="content/photo-portfolio/PXL_20220821_220212761.MP_small.webp"
-						data-full="content/photo-portfolio/PXL_20220821_220212761.MP.jpg" alt="Urban street perspective"
 						loading="lazy">
 				</figure>
 				<figure class="photo">
@@ -712,13 +707,17 @@
 				</figure>
 			</div>
 
-			<!-- AERIAL TRIPTYCH: Drone landscape vistas -->
+			<!-- HERO (Full-width aerial) -->
 			<div class="row">
 				<figure class="photo">
 					<img src="content/photo-portfolio/DJI_0220_small.webp"
 						data-full="content/photo-portfolio/DJI_0220.JPG" alt="Aerial landscape vista I"
 						loading="lazy">
 				</figure>
+			</div>
+
+			<!-- AERIAL PAIR -->
+			<div class="row">
 				<figure class="photo">
 					<img src="content/photo-portfolio/DJI_0331_small.webp"
 						data-full="content/photo-portfolio/DJI_0331.JPG" alt="Aerial landscape vista II"
