@@ -57,7 +57,7 @@
     "title": "AI and Computational Design: Eliminating Technical Barriers. Amplifying Human Ideas.",
     "blurb": "",
     "category": "School",
-    "city": "Cuidad de Mexico",
+    "city": "Ciudad de México",
     "lat": "19.3",
     "long": "-99.2",
     "attendees": 100
@@ -198,7 +198,7 @@
     "year": "2026",
     "topic": "Tour",
     "body": "UNC Charlotte",
-    "title": "Tour of the New Charlotte Meklenburg County Library",
+    "title": "Tour of the New Charlotte Mecklenburg County Library",
     "category": "School",
     "city": "Charlotte",
     "lat": "35.2",
@@ -340,7 +340,7 @@
     "year": "2024",
     "topic": "AI",
     "body": "BIMxt Baltimore Chapter",
-    "title": "Naviating the AI Hype: Fears and Opportunies",
+    "title": "Navigating the AI Hype: Fears and Opportunities",
     "blurb": "AI has seemingly come out of nowhere with an explosion of tools and even more hype. This rapid fire session we will be a introduction and overview of what you need to know about AI.  We will examine AI's pivotal role in enhancing design efficiency and creativity, including workforce transformation and sustainable design.We'll delve into the shift in professional roles and skill sets needed to navigate AI adoption.  Additionally, the discussion will cover  its historical evolution and potential future impact on architectural practices alongside challenges and ethical considerations AI introduces. This session aims to offer insights into leveraging AI for advancing architectural design, encouraging a forward-thinking approach to adopting AI tools into your workflows. Join us to start your journey of understanding AI's contribution to the practice of architecture.",
     "category": "Conference",
     "city": "Baltimore",
@@ -353,7 +353,7 @@
     "year": "2024",
     "topic": "AI",
     "body": "BIMxt Washington DC Chapter",
-    "title": "Naviating the AI Hype: Fears and Opportunies",
+    "title": "Navigating the AI Hype: Fears and Opportunities",
     "blurb": "AI has seemingly come out of nowhere with an explosion of tools and even more hype. This rapid fire session we will be a introduction and overview of what you need to know about AI.  We will examine AI's pivotal role in enhancing design efficiency and creativity, including workforce transformation and sustainable design.We'll delve into the shift in professional roles and skill sets needed to navigate AI adoption.  Additionally, the discussion will cover  its historical evolution and potential future impact on architectural practices alongside challenges and ethical considerations AI introduces. This session aims to offer insights into leveraging AI for advancing architectural design, encouraging a forward-thinking approach to adopting AI tools into your workflows. Join us to start your journey of understanding AI's contribution to the practice of architecture.",
     "category": "Conference",
     "city": "Washington DC",
@@ -404,7 +404,7 @@
     "year": "2024",
     "topic": "Computation",
     "body": "University Illinois Urbana Champagne",
-    "title": "Computational Designerers Journey",
+    "title": "Computational Designer's Journey",
     "category": "School",
     "city": "Urbana-Champaign",
     "lat": "41.8",
@@ -615,6 +615,14 @@
     "section": "Awards",
     "year": "2021",
     "title": "ENR National Top 20 under 40 Recipient",
+    "link": "https://www.enr.com/blogs/13-critical-path/post/50808-enr-names-2021-top-20-under-40",
+    "image": "content/aia/enr-logo.png"
+  },
+  {
+    "section": "Awards",
+    "year": "2021",
+    "title": "ENR Southeast Top Young Professionals Recipient",
+    "link": "https://www.enr.com/articles/50956-enr-southeasts-2021-top-young-professionals",
     "image": "content/aia/enr-logo.png"
   },
   {
@@ -622,7 +630,7 @@
     "projectID": "1648",
     "year": "2022",
     "body": "Parametric Architecture",
-    "title": "Parking Deck 2, A Renewal Project By Clark Nexen",
+    "title": "Parking Deck 2, A Renewal Project By Clark Nexsen",
     "scope": "about candidate's work",
     "link": "https://parametric-architecture.com/parking-deck-2-a-renewal-project-by-clark-nexen/?srsltid=AfmBOoq6csmP_wFVkLeXZKs6Ng9O4yKkp0TUexRTRY4DuGe1ChdCtUpE",
     "image": "content/aia/parametricarchitecture-logo.png"
@@ -752,7 +760,7 @@
     "projectID": "1538",
     "year": "2013",
     "body": "Architect Magazine",
-    "title": "(Project) Architect Magazine: James B. Hunt Jr. Library, Designed by SnÃ¸hetta",
+    "title": "(Project) Architect Magazine: James B. Hunt Jr. Library, Designed by Snøhetta",
     "scope": "About candidate's work",
     "link": "https://www.architectmagazine.com/design/buildings/james-b-hunt-jr-library-designed-by-snhetta_o",
     "image": "content/aia/architectmagazine-logo.avif"
@@ -962,7 +970,7 @@
   },
   {
     "section": "Curriculum Vitae",
-    "years": "2004 - 2008",
+    "years": "2004 - Dec 2007",
     "firm": "NC State University",
     "title1": "Masters of Architecture",
     "title2": ""
@@ -973,5 +981,14 @@
     "firm": "Appalachian State University",
     "title1": "Drafting and Design",
     "title2": ""
+  },
+  {
+    "section": "Publications",
+    "year": "2021",
+    "body": "ENR Southeast",
+    "title": "ENR Southeast's 2021 Top Young Professionals: Early technology adopter transforms firm's design processes",
+    "scope": "About candidate",
+    "link": "https://www.enr.com/articles/50956-enr-southeasts-2021-top-young-professionals",
+    "image": "content/aia/enr-logo.png"
   }
 ]
