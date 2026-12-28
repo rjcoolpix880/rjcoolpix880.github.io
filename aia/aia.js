@@ -4,9 +4,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     try {
         // Fetch the data files
-        const [projectsRes, awardsRes] = await Promise.all([
+        const [projectsRes, awardsRes, writing] = await Promise.all([
             fetch('/project-data.json'),
-            fetch('/project-awards.json')
+            fetch('/project-awards.json'),
+            writingReady
         ]);
 
         const projects = await projectsRes.json();
@@ -20,6 +21,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             const awards = awardsMap[pid] || [];
 
             if (project) {
+                project.briefDescription = websiteText(writing, pid, 'brief');
                 renderProject(item, project, awards);
             } else {
                 item.innerHTML = `<div class="error">Project ${pid} not found</div>`;

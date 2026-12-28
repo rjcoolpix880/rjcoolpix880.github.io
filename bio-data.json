@@ -2,6 +2,20 @@
   {
     "section": "Speaking Engagements",
     "year": "2026",
+    "topic": "AI",
+    "body": "aec+tech Talks",
+    "title": "AI Adoption in AEC Practice",
+    "blurb": "A discussion of where AI is paying off in AEC practice, where adoption is stalling, and how firms can set up governance. Ryan Johnson (Clark Nexsen) shared examples including vibe coding for BIM management and using AI to cut a facade script's run time from 65 days to 9 minutes. The session was hosted by Niknaz Aftahi (aec+tech) and also featured Aaron Vorwerk (Egnyte) and Brian Diercks.",
+    "category": "Virtual",
+    "city": "",
+    "lat": "",
+    "long": "",
+    "link": "https://www.youtube.com/watch?v=Y9o-g_Jv8XQ",
+    "image": "content/aia/2026-aectech-podcast.png"
+  },
+  {
+    "section": "Speaking Engagements",
+    "year": "2026",
     "topic": "Computation",
     "body": "Penn State",
     "title": "Computational Design in Practice",
