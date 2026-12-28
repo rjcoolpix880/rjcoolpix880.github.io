@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Ryan Johnson - Video &amp; Photography</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="content/RJ.css">
+</head>
+
+<body>
+
+	<!-- This page has no content of its own. It loads the pages below and stacks
+	     them in order, so edit video.html or photo.html and it updates here too.
+	     (Needs a web server, e.g. Live Server; won't load by double-clicking.) -->
+	<div data-page="video.html"></div>
+	<div data-page="photo.html"></div>
+
+	<script>
+		async function loadPage(slot) {
+			const url = slot.dataset.page;
+			try {
+				const response = await fetch(url);
+				if (!response.ok) throw new Error(response.status);
+				const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+
+				// Bring along the page's own <style> blocks and its content
+				page.querySelectorAll('style').forEach(style => document.head.appendChild(style));
+				const scripts = [...page.querySelectorAll('script')];
+				slot.replaceChildren(...page.querySelectorAll('.entirepage'));
+				return scripts;
+			} catch (error) {
+				console.error('Could not load ' + url, error);
+				slot.innerHTML = '<p><a href="' + url + '">Open ' + url + '</a></p>';
+				return [];
+			}
+		}
+
+		// Scripts from a loaded page don't run by themselves, so re-create them
+		function runScript(original) {
+			return new Promise(resolve => {
+				const script = document.createElement('script');
+				if (original.hasAttribute('src')) {
+					script.onload = script.onerror = resolve;
+					script.src = original.getAttribute('src');
+					document.body.appendChild(script);
+				} else {
+					script.textContent = original.textContent;
+					document.body.appendChild(script);
+					resolve();
+				}
+			});
+		}
+
+		window.addEventListener('load', async () => {
+			const slots = [...document.querySelectorAll('[data-page]')];
+			const scripts = (await Promise.all(slots.map(loadPage))).flat();
+			for (const script of scripts) await runScript(script);
+
+			// imageModal.js waits for this event, which already fired before it was loaded
+			document.dispatchEvent(new Event('DOMContentLoaded'));
+		});
+	</script>
+</body>
+
+</html>
